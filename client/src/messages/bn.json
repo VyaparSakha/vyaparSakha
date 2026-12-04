@@ -38,6 +38,9 @@
     "notAvailable": "অনুপলব্ধ"
   },
   "navigation": {
+    "home": "হোম",
+    "pricing": "মূল্য নির্ধারণ",
+    "desktopApp": "ডেস্কটপ অ্যাপ",
     "dashboard": "ড্যাশবোর্ড",
     "copilot": "সংবাদ",
     "about": "আমাদের সম্পর্কে",

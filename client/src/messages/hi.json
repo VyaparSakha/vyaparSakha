@@ -38,6 +38,9 @@
     "notAvailable": "उपलब्ध नहीं"
   },
   "navigation": {
+    "home": "होम",
+    "pricing": "मूल्य निर्धारण",
+    "desktopApp": "डेस्कटॉप ऐप",
     "dashboard": "डैशबोर्ड",
     "copilot": "संवाद",
     "about": "हमारे बारे में",

@@ -38,6 +38,9 @@
     "notAvailable": "N/A"
   },
   "navigation": {
+    "home": "Home",
+    "pricing": "Pricing",
+    "desktopApp": "Desktop App",
     "dashboard": "Dashboard",
     "copilot": "Samvad",
     "about": "About",

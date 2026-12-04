@@ -185,6 +185,8 @@ export default function Navbar() {
         return t("navigation.about") || "About";
       case "Docs":
         return t("navigation.docs") || "Docs";
+      case "Desktop App":
+        return t("navigation.desktopApp") || "Desktop App";
       default:
         return label;
     }
