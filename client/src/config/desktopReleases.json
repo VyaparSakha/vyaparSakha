@@ -1,28 +1,28 @@
 [
   {
-    "version": "0.1.1",
+    "version": "0.1.3",
     "releasedAt": "2026-12-04",
-    "notes": "v0.1.2",
+    "notes": "Desktop release v0.1.3 with offline billing and native desktop support.",
     "latest": true,
     "platforms": {
       "win": {
         "available": true,
-        "fileName": "Vyapar-Sathi-Setup-0.1.1.exe",
-        "downloadUrl": "https://github.com/VyaparSakha/vyaparSakha/releases/download/v0.1.1/Vyapar-Sathi-Setup-0.1.1.exe",
+        "fileName": "Vyapar-Sathi-Setup-0.1.3.exe",
+        "downloadUrl": "https://github.com/VyaparSakha/vyaparSakha/releases/download/v0.1.3/Vyapar-Sathi-Setup-0.1.3.exe",
         "sizeLabel": "205.6 MB",
         "arch": "Windows 10 / 11 (64-bit)"
       },
       "mac": {
         "available": true,
-        "fileName": "Vyapar-Sathi-0.1.1.dmg",
-        "downloadUrl": "https://github.com/VyaparSakha/vyaparSakha/releases/download/v0.1.1/Vyapar-Sathi-0.1.1.dmg",
+        "fileName": "Vyapar-Sathi-0.1.3.dmg",
+        "downloadUrl": "https://github.com/VyaparSakha/vyaparSakha/releases/download/v0.1.3/Vyapar-Sathi-0.1.3.dmg",
         "sizeLabel": "214.8 MB",
         "arch": "macOS (Universal / Apple Silicon & Intel)"
       },
       "linux": {
         "available": true,
-        "fileName": "Vyapar-Sathi-0.1.1.AppImage",
-        "downloadUrl": "https://github.com/VyaparSakha/vyaparSakha/releases/download/v0.1.1/Vyapar-Sathi-0.1.1.AppImage",
+        "fileName": "Vyapar-Sathi-0.1.3.AppImage",
+        "downloadUrl": "https://github.com/VyaparSakha/vyaparSakha/releases/download/v0.1.3/Vyapar-Sathi-0.1.3.AppImage",
         "sizeLabel": "197.0 MB",
         "arch": "Linux (x86_64 AppImage)"
       }
