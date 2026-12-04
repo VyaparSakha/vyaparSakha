@@ -111,11 +111,16 @@ jobs:
           path: client/dist-electron
           merge-multiple: true
 
-      - name: Read app version
+      - name: Read built installer version
         id: meta
         working-directory: client
         run: |
-          VERSION=$(node -p "require('./package.json').version")
+          EXE_FILE=$(ls dist-electron/Vyapar-Sathi-Setup-*.exe 2>/dev/null | head -n 1 || true)
+          if [ -n "$EXE_FILE" ]; then
+            VERSION=$(basename "$EXE_FILE" .exe | sed 's/^Vyapar-Sathi-Setup-//')
+          else
+            VERSION=$(node -p "require('./package.json').version")
+          fi
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
 
@@ -136,6 +141,7 @@ jobs:
         working-directory: client
         run: |
           node scripts/publish-desktop-release.mjs \
+            --version="${{ steps.meta.outputs.version }}" \
             --base-url="https://github.com/${{ github.repository }}/releases/download/${{ steps.meta.outputs.tag }}" \
             "${{ github.event.inputs.release_notes }}"
 

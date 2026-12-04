@@ -5,12 +5,13 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const pkg = JSON.parse(fs.readFileSync(path.join(rootDir, 'package.json'), 'utf8'));
-const version = pkg.version;
 
 const args = process.argv.slice(2);
+const versionArg = args.find((a) => a.startsWith('--version='));
+const version = versionArg ? versionArg.slice('--version='.length).trim() : pkg.version;
 const baseUrlArg = args.find((a) => a.startsWith('--base-url='));
 const baseUrl = baseUrlArg ? baseUrlArg.slice('--base-url='.length).replace(/\/+$/, '') : '';
-const noteArgs = args.filter((a) => !a.startsWith('--base-url='));
+const noteArgs = args.filter((a) => !a.startsWith('--base-url=') && !a.startsWith('--version='));
 
 const distDir = path.join(rootDir, 'dist-electron');
 const downloadsDir = path.join(rootDir, 'desktop-releases');
